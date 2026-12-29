@@ -231,6 +231,13 @@ html, body {
   border-bottom-color: var(--primary);
 }
 
+.tab-close {
+  display: none;
+  flex: 0 0 38px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
 .search-box {
   padding: 10px;
 }
@@ -816,13 +823,24 @@ html, body {
     touch-action: manipulation;
   }
   .sidebar {
-    position: absolute;
+    position: fixed;
     left: 0;
-    top: 50px;
+    top: 0;
     bottom: 0;
-    z-index: 25;
-    width: min(86vw, 320px);
-    box-shadow: 8px 0 32px rgba(0, 0, 0, 0.65);
+    z-index: 50;
+    width: min(88vw, 330px);
+    box-shadow: 12px 0 40px rgba(0, 0, 0, 0.72);
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .sidebar.collapsed {
+    transform: translateX(-105%);
+    width: min(88vw, 330px);
+  }
+  .tab-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
   .detected-pill {
     display: none;

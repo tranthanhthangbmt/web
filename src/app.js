@@ -120,6 +120,7 @@ const el = {
   modelSelect: document.getElementById('modelSelect'),
   btnMidi: document.getElementById('btnMidi'),
   btnSidebar: document.getElementById('btnSidebar'),
+  btnCloseSidebar: document.getElementById('btnCloseSidebar'),
   sidebar: document.getElementById('sidebar'),
   libraryList: document.getElementById('libraryList'),
   searchInput: document.getElementById('searchInput'),
@@ -750,6 +751,7 @@ async function selectSong(songEntry) {
   updateFavButton();
   if (state.metronomeOn) restartMetronomeTimer();
   if (state.bgmOn) restartBgmTimer();
+  if (window.innerWidth <= 900) el.sidebar.classList.add('collapsed');
   renderLibraryList();
 }
 
@@ -785,6 +787,7 @@ async function selectLevel(levelEntry) {
   loadLevelStage(0);
   renderStagePills(lv.stages);
   updateFavButton();
+  if (window.innerWidth <= 900) el.sidebar.classList.add('collapsed');
   renderLibraryList();
 }
 
@@ -1309,6 +1312,9 @@ el.btnMidi.addEventListener('click', async () => {
 });
 
 el.btnSidebar.addEventListener('click', () => el.sidebar.classList.toggle('collapsed'));
+if (el.btnCloseSidebar) {
+  el.btnCloseSidebar.addEventListener('click', () => el.sidebar.classList.add('collapsed'));
+}
 el.btnFav.addEventListener('click', toggleFavoriteCurrent);
 el.btnPrevStep.addEventListener('click', () => stepBy(-1));
 el.btnNextStep.addEventListener('click', () => stepBy(1));
@@ -1549,6 +1555,9 @@ window.addEventListener('keyup', (e) => {
 });
 
 // Init
+if (window.innerWidth <= 900) {
+  el.sidebar.classList.add('collapsed');
+}
 buildKeyboard();
 loadInitialData();
 requestAnimationFrame(renderFrame);
