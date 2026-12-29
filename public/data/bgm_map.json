@@ -1,0 +1,614 @@
+{
+  "Library_PianoBasics1_05_40thSymphonyMozart_Slower.song.json": {
+    "url": "./public/bgm/symphony_40.oga",
+    "sourceTitle": "Mozart Symphony 40 G minor - 3 Menuetto, Allegretto-Trio.oga",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PreAdvanced1_40Symphony.song.json": {
+    "url": "./public/bgm/symphony_40.oga",
+    "sourceTitle": "Mozart Symphony 40 G minor - 3 Menuetto, Allegretto-Trio.oga",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical_FurElise_Slow.song.json": {
+    "url": "./public/bgm/fur_elise.ogg",
+    "sourceTitle": "fur_elise.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical_FurElise_Medium.song.json": {
+    "url": "./public/bgm/fur_elise.ogg",
+    "sourceTitle": "fur_elise.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical_FurElise_Fast.song.json": {
+    "url": "./public/bgm/fur_elise.ogg",
+    "sourceTitle": "fur_elise.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics1_StarDD_OdeToJoy.song.json": {
+    "url": "./public/bgm/ode_to_joy.ogg",
+    "sourceTitle": "ode_to_joy.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics1_OdeToJoy.song.json": {
+    "url": "./public/bgm/ode_to_joy.ogg",
+    "sourceTitle": "ode_to_joy.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2_OdeToJoy_Duet.song.json": {
+    "url": "./public/bgm/ode_to_joy.ogg",
+    "sourceTitle": "ode_to_joy.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics3_OdeToJoy.song.json": {
+    "url": "./public/bgm/ode_to_joy.ogg",
+    "sourceTitle": "ode_to_joy.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PopChords1_OdeToJoy.song.json": {
+    "url": "./public/bgm/ode_to_joy.ogg",
+    "sourceTitle": "ode_to_joy.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical1_BachMinuetG.song.json": {
+    "url": "./public/bgm/minuet_in_g.ogg",
+    "sourceTitle": "minuet_in_g.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical3Bach2_MinuetGMinor_Slow.song.json": {
+    "url": "./public/bgm/minuet_in_g.ogg",
+    "sourceTitle": "minuet_in_g.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical3Bach1_MinuetGMajor_Slow.song.json": {
+    "url": "./public/bgm/minuet_in_g.ogg",
+    "sourceTitle": "minuet_in_g.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical3Bach1_MinuetGMajor.song.json": {
+    "url": "./public/bgm/minuet_in_g.ogg",
+    "sourceTitle": "minuet_in_g.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical3Bach2_MinuetGMinor.song.json": {
+    "url": "./public/bgm/minuet_in_g.ogg",
+    "sourceTitle": "minuet_in_g.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical3Bach2_MinuetGMinor_Fast.song.json": {
+    "url": "./public/bgm/minuet_in_g.ogg",
+    "sourceTitle": "minuet_in_g.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical3Bach1_MinuetGMajor_Fast.song.json": {
+    "url": "./public/bgm/minuet_in_g.ogg",
+    "sourceTitle": "minuet_in_g.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics5_ClairDeLune.song.json": {
+    "url": "./public/bgm/clair_de_lune.mp3",
+    "sourceTitle": "clair_de_lune.mp3",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_TheEntertainer_PartA.song.json": {
+    "url": "./public/bgm/the_entertainer.oga",
+    "sourceTitle": "the_entertainer.oga",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_TheEntertainer_Slowly.song.json": {
+    "url": "./public/bgm/the_entertainer.oga",
+    "sourceTitle": "the_entertainer.oga",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_TheEntertainer.song.json": {
+    "url": "./public/bgm/the_entertainer.oga",
+    "sourceTitle": "the_entertainer.oga",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_TheEntertainer_Fast.song.json": {
+    "url": "./public/bgm/the_entertainer.oga",
+    "sourceTitle": "the_entertainer.oga",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_ChordStyling3_TheEntertainer.song.json": {
+    "url": "./public/bgm/the_entertainer.oga",
+    "sourceTitle": "the_entertainer.oga",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_TurkishMarch_TurkishMarchSlow.song.json": {
+    "url": "./public/bgm/turkish_march.ogg",
+    "sourceTitle": "turkish_march.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_TurkishMarch_TurkishMarchMedium.song.json": {
+    "url": "./public/bgm/turkish_march.ogg",
+    "sourceTitle": "turkish_march.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_TurkishMarch_TurkishMarchFast.song.json": {
+    "url": "./public/bgm/turkish_march.ogg",
+    "sourceTitle": "turkish_march.ogg",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2Diffix_JingleBells.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2_JingleBells_Traditional_Kids.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2Diffix_JingleBells_PicoKidsV2.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2_JingleBells.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2_JingleBells_Duet.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2_ThrowBack_JingleBells_Fix.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2_ThrowBack_JingleBells.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_JingleBellsRock_GMajor.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_ChordStyling1_JingleBells.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Arpeggios1_JingleBells.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_JazzChords1_JingleBellsRock.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics8_JingleBellsFull_GMajor.song.json": {
+    "url": "./public/bgm/jingle_bells.mp3",
+    "sourceTitle": "Jingle Bells (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_SilentNight_BbMajor.song.json": {
+    "url": "./public/bgm/silent_night.mp3",
+    "sourceTitle": "silent_night.mp3",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Arpeggios1_SilentNight.song.json": {
+    "url": "./public/bgm/silent_night.mp3",
+    "sourceTitle": "silent_night.mp3",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_JazzChords1_SilentNight.song.json": {
+    "url": "./public/bgm/silent_night.mp3",
+    "sourceTitle": "silent_night.mp3",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_LeadSheet3_SilentNight.song.json": {
+    "url": "./public/bgm/silent_night.mp3",
+    "sourceTitle": "silent_night.mp3",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_JoyToTheWorld.song.json": {
+    "url": "./public/bgm/joy_to_the_world.mp3",
+    "sourceTitle": "joy_to_the_world.mp3",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics8_JoyToTheWorld.song.json": {
+    "url": "./public/bgm/joy_to_the_world.mp3",
+    "sourceTitle": "joy_to_the_world.mp3",
+    "license": "Public Domain / CC",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PopChords2_Holiday_OHolyNight_CMajor.song.json": {
+    "url": "./public/bgm/o_holy_night.mp3",
+    "sourceTitle": "O Holy Night (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics8_Holiday_OHolyNight_CMajor.song.json": {
+    "url": "./public/bgm/o_holy_night.mp3",
+    "sourceTitle": "O Holy Night (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics3_WhenTheSaints.song.json": {
+    "url": "./public/bgm/when_the_saints.mp3",
+    "sourceTitle": "When the Saints Go Marching In - Gateway Brass - United States Air Force Band of the West.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics3_JesuJoyOfMansDesiring.song.json": {
+    "url": "./public/bgm/pd_jesu_joy_of_man_s_desiring.mp3",
+    "sourceTitle": "Jesu, Joy of Man's Desiring (ISRC USUAN1100189).mp3",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_JesuJoyOfMansDesiring.song.json": {
+    "url": "./public/bgm/pd_jesu_joy_of_man_s_desiring.mp3",
+    "sourceTitle": "Jesu, Joy of Man's Desiring (ISRC USUAN1100189).mp3",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics5_JesuJoyOfMansDesiring.song.json": {
+    "url": "./public/bgm/pd_jesu_joy_of_man_s_desiring.mp3",
+    "sourceTitle": "Jesu, Joy of Man's Desiring (ISRC USUAN1100189).mp3",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics7_JesuJoyOfMansDesiring.song.json": {
+    "url": "./public/bgm/pd_jesu_joy_of_man_s_desiring.mp3",
+    "sourceTitle": "Jesu, Joy of Man's Desiring (ISRC USUAN1100189).mp3",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics3_WaterMusic.song.json": {
+    "url": "./public/bgm/pd_water_music.ogg",
+    "sourceTitle": "7-George Frideric Handel - Water Music Suite in F major (Bourre-Hornpipe) HWV348.ogg",
+    "license": "CC BY-SA 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics5_WaterMusic.song.json": {
+    "url": "./public/bgm/pd_water_music.ogg",
+    "sourceTitle": "7-George Frideric Handel - Water Music Suite in F major (Bourre-Hornpipe) HWV348.ogg",
+    "license": "CC BY-SA 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics7_WaterMusic.song.json": {
+    "url": "./public/bgm/pd_water_music.ogg",
+    "sourceTitle": "7-George Frideric Handel - Water Music Suite in F major (Bourre-Hornpipe) HWV348.ogg",
+    "license": "CC BY-SA 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PreAdvanced2_WaterMusic.song.json": {
+    "url": "./public/bgm/pd_water_music.ogg",
+    "sourceTitle": "7-George Frideric Handel - Water Music Suite in F major (Bourre-Hornpipe) HWV348.ogg",
+    "license": "CC BY-SA 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_WeWishYouAMerryChristmas.song.json": {
+    "url": "./public/bgm/pd_we_wish_you_a_merry_christmas.mp3",
+    "sourceTitle": "We Wish You a Merry Christmas (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Arpeggios1_WeWishYouAMerryChristmas.song.json": {
+    "url": "./public/bgm/pd_we_wish_you_a_merry_christmas.mp3",
+    "sourceTitle": "We Wish You a Merry Christmas (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PopChords3_WeWishYouAMerryChristmas.song.json": {
+    "url": "./public/bgm/pd_we_wish_you_a_merry_christmas.mp3",
+    "sourceTitle": "We Wish You a Merry Christmas (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics8_WeWishYouAMerryChristmas.song.json": {
+    "url": "./public/bgm/pd_we_wish_you_a_merry_christmas.mp3",
+    "sourceTitle": "We Wish You a Merry Christmas (2020) - Starlifter and Roots in Blue - United States Air Force Band of Mid-America.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_BellaCiao.song.json": {
+    "url": "./public/bgm/pd_bella_ciao.ogg",
+    "sourceTitle": "Bella Ciao (whistle).ogg",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics7_BellaCiao.song.json": {
+    "url": "./public/bgm/pd_bella_ciao.ogg",
+    "sourceTitle": "Bella Ciao (whistle).ogg",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PopChords3_BellaCiao.song.json": {
+    "url": "./public/bgm/pd_bella_ciao.ogg",
+    "sourceTitle": "Bella Ciao (whistle).ogg",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_CanonInD.song.json": {
+    "url": "./public/bgm/pd_canon_in_d.mp3",
+    "sourceTitle": "Canon in D Major (ISRC USUAN1100301).mp3",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics8_CanonInD.song.json": {
+    "url": "./public/bgm/pd_canon_in_d.mp3",
+    "sourceTitle": "Canon in D Major (ISRC USUAN1100301).mp3",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical1_VivaldiSpring.song.json": {
+    "url": "./public/bgm/pd_spring.oga",
+    "sourceTitle": "Vivaldi - Four Seasons 2 Summer mvt 2 Adagio - John Harrison violin.oga",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_Classical1_VivaldiSpringFaster.song.json": {
+    "url": "./public/bgm/pd_spring.oga",
+    "sourceTitle": "Vivaldi - Four Seasons 2 Summer mvt 2 Adagio - John Harrison violin.oga",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2_MarchFromTheNutCracker_PicoKidsV2.song.json": {
+    "url": "./public/bgm/pd_nutcracker.mp3",
+    "sourceTitle": "Yellowstone sound library - Clark’s Nutcracker - 001.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics4_HappyBirthday_FMajor.song.json": {
+    "url": "./public/bgm/pd_happy_birthday.ogg",
+    "sourceTitle": "Backyard Music - Badumm Badumm Happy Birthday to ya.ogg",
+    "license": "CC BY 3.0",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics6_MapleLeaf.song.json": {
+    "url": "./public/bgm/pd_maple_leaf.mp3",
+    "sourceTitle": "Maple Leaf Rag - Strolling Strings - United States Air Force Band.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics8_Halloween_BachToccata_GMinor.song.json": {
+    "url": "./public/bgm/pd_toccata_and_fugue.ogg",
+    "sourceTitle": "BachToccataAndFugueInDMinorOpeningPianoHiFi.ogg",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PreAdvanced2_WaltzOfTheFlowers.song.json": {
+    "url": "./public/bgm/pd_waltz_of_the_flowers.mp3",
+    "sourceTitle": "P.I. Tchaikovsky's Waltz of the Flowers Performed by The U.S. Army Band, c. 2019.mp3",
+    "license": "Public domain",
+    "source": "Wikimedia Commons"
+  },
+  "Library_PianoBasics2Diffix_IrishRover.song.json": {
+    "url": "./public/bgm/ia_the_irish_rover.mp3",
+    "sourceTitle": "The Irish Emigrant, Wearing of the Green, Irish Rover, Minstrel Boy",
+    "license": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics2Diffix_IrishRover_PicoKidsV2.song.json": {
+    "url": "./public/bgm/ia_the_irish_rover.mp3",
+    "sourceTitle": "The Irish Emigrant, Wearing of the Green, Irish Rover, Minstrel Boy",
+    "license": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics2_IrishRover.song.json": {
+    "url": "./public/bgm/ia_the_irish_rover.mp3",
+    "sourceTitle": "The Irish Emigrant, Wearing of the Green, Irish Rover, Minstrel Boy",
+    "license": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics4_DanceOfTheSugarPlum.song.json": {
+    "url": "./public/bgm/ia_dance_of_the_sugar_plum_fairy.mp3",
+    "sourceTitle": "Abydos Music - Dance of the Sugar Plum Fairy - Tchaikovsky",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics7_DanceOfTheSugarPlum.song.json": {
+    "url": "./public/bgm/ia_dance_of_the_sugar_plum_fairy.mp3",
+    "sourceTitle": "Abydos Music - Dance of the Sugar Plum Fairy - Tchaikovsky",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics8_DanceOfTheSugarPlumFairy.song.json": {
+    "url": "./public/bgm/ia_dance_of_the_sugar_plum_fairy.mp3",
+    "sourceTitle": "Abydos Music - Dance of the Sugar Plum Fairy - Tchaikovsky",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_LeadSheet1_Holiday_AuldLangSyne.song.json": {
+    "url": "./public/bgm/ia_auld_lang_syne.mp3",
+    "sourceTitle": "Auld Lang Syne",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_ChordStyling2_Holiday_AuldLangSyne.song.json": {
+    "url": "./public/bgm/ia_auld_lang_syne.mp3",
+    "sourceTitle": "Auld Lang Syne",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics7_Holiday_AuldLangSyne.song.json": {
+    "url": "./public/bgm/ia_auld_lang_syne.mp3",
+    "sourceTitle": "Auld Lang Syne",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics4_Hark.song.json": {
+    "url": "./public/bgm/ia_hark_the_herald_angels_sing.mp3",
+    "sourceTitle": "Hark！The Herald Angels Sing (0m 56s)",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics8_Hark.song.json": {
+    "url": "./public/bgm/ia_hark_the_herald_angels_sing.mp3",
+    "sourceTitle": "Hark！The Herald Angels Sing (0m 56s)",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics4_LaBambaDiffix.song.json": {
+    "url": "./public/bgm/ia_la_bamba.mp3",
+    "sourceTitle": "Mcdonald's Restaurants Canada \"Fajitas- La Bamba and Mexican Song\" # MCD-151-93-30E and MCD-152-93-60E",
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics4DiffFix_LaBamba.song.json": {
+    "url": "./public/bgm/ia_la_bamba.mp3",
+    "sourceTitle": "Mcdonald's Restaurants Canada \"Fajitas- La Bamba and Mexican Song\" # MCD-151-93-30E and MCD-152-93-60E",
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics3_WeWishYouAMerryChristmas_Duet.song.json": {
+    "url": "./public/bgm/ia_we_wish_you_a_merry_christmas_duet.mp3",
+    "sourceTitle": "Nargo - We Wish You A Merry Christmas",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics4_ComeAllYeFaithful_FMajor.song.json": {
+    "url": "./public/bgm/ia_come_all_ye_faithful.mp3",
+    "sourceTitle": "Tara Newton-Wordsworth - O Come All Ye Faithful",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics4DiffFix_RedRiverValley.song.json": {
+    "url": "./public/bgm/ia_red_river_valley.mp3",
+    "sourceTitle": "Red River Valley - American Folk Song (ca. 1870)",
+    "license": "http://creativecommons.org/licenses/by/3.0/us/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics5_ThisLandIsYourLand.song.json": {
+    "url": "./public/bgm/ia_this_land_is_your_land.mp3",
+    "sourceTitle": "How 'This Land Is Your Land' Roamed & Rambled Into American Life NPR",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics6_MountainKing.song.json": {
+    "url": "./public/bgm/ia_in_the_hall_of_the_mountain_king.mp3",
+    "sourceTitle": "Grieg: Peer Gynt (incidental music), Op. 23: Act II, In the Hall of the Mountain King (Blomstedt-SFS 1988)",
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "source": "Internet Archive"
+  },
+  "Library_Arpeggios1_MyBonnie.song.json": {
+    "url": "./public/bgm/ia_my_bonnie.mp3",
+    "sourceTitle": "Bring back my Bonnie to me",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics8_ChineseDance.song.json": {
+    "url": "./public/bgm/ia_chinese_dance.mp3",
+    "sourceTitle": "Tchaikovsky Chinese Dance The Nutcracker Suite ( 8 Bits Version)",
+    "license": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics8_DanseMacabre.song.json": {
+    "url": "./public/bgm/ia_danse_macabre.mp3",
+    "sourceTitle": "Avalon Audio - Danse Macabre Halloween_Short_4",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics8_MiniatureOverture.song.json": {
+    "url": "./public/bgm/ia_miniature_overture.mp3",
+    "sourceTitle": "Overture miniature",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PianoBasics8_RussianDance.song.json": {
+    "url": "./public/bgm/ia_russian_dance.mp3",
+    "sourceTitle": "Carlos Carty - Tchaikovsky - Russian Dance (Nutcracker)",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_Classical3Bach2_AirOnGString_GMajor_Slow.song.json": {
+    "url": "./public/bgm/ia_air_on_g_string_slower.mp3",
+    "sourceTitle": "EdRecords - Classical Air on the G String",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_Classical3Bach1_Arioso_CMajor_Slow.song.json": {
+    "url": "./public/bgm/ia_arioso_slower.mp3",
+    "sourceTitle": "Juliano Molteni - Arioso (Organ Version) - J. S. Bach",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_Classical3Bach2_AirOnGString_GMajor.song.json": {
+    "url": "./public/bgm/ia_air_on_g_string_medium_speed.mp3",
+    "sourceTitle": "EdRecords - Classical Air on the G String",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_Classical3Bach1_Arioso_CMajor.song.json": {
+    "url": "./public/bgm/ia_arioso_medium_speed.mp3",
+    "sourceTitle": "Juliano Molteni - Arioso (Organ Version) - J. S. Bach",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_Classical3Bach2_AirOnGString_GMajor_Fast.song.json": {
+    "url": "./public/bgm/ia_air_on_g_string_faster.mp3",
+    "sourceTitle": "EdRecords - Classical Air on the G String",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_Classical3Bach1_Arioso_CMajor_Fast.song.json": {
+    "url": "./public/bgm/ia_arioso_faster.mp3",
+    "sourceTitle": "Juliano Molteni - Arioso (Organ Version) - J. S. Bach",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PreAdvanced1_Kalinka.song.json": {
+    "url": "./public/bgm/ia_kalinka.mp3",
+    "sourceTitle": "ALEX NATIVE - Kalinka Malinka",
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "source": "Internet Archive"
+  },
+  "Library_PreAdvanced1_Bolero.song.json": {
+    "url": "./public/bgm/ia_bolero.mp3",
+    "sourceTitle": "Bolero Ravel",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Internet Archive"
+  }
+}

@@ -1,0 +1,9 @@
+# Không đưa script trích xuất Python lên repo GitHub Pages
+scripts/
+*.py
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Tùy chọn: bỏ comment dòng dưới nếu muốn repo siêu nhẹ (~42 MB thay vì ~170 MB)
+# public/bgm/

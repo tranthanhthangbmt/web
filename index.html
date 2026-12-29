@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#6d28d9" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="PianoWeb Pro" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>PianoWeb — Nghe nốt đàn thực tế (NMF Engine)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2338bdf8'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='36' fill='%230b1020'%3E%E2%99%AA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-dot">♪</div>
+        <div>
+          <div class="brand-title">PianoWeb Pro</div>
+          <div class="brand-sub">16kHz FFT + β-NMF • 92 khóa học • 2,243 bài • 5,687 level</div>
+        </div>
+      </div>
+
+      <div class="detected-pill" id="detectedPill">
+        <span class="pill-label">Đang nghe:</span>
+        <span class="pill-notes" id="detectedNotes">—</span>
+      </div>
+
+      <div class="controls">
+        <button id="btnMic" class="btn btn-primary">
+          <span class="dot" id="micDot"></span>
+          <span id="micLabel">Bật Micro</span>
+        </button>
+
+        <div class="meter-wrap" title="Âm lượng đầu vào Microphone">
+          <div class="meter-bar" id="rmsBar"></div>
+        </div>
+
+        <label class="sens-wrap" title="Độ nhạy nhận diện NMF">
+          <span>Nhạy</span>
+          <input type="range" id="sensSlider" min="0.2" max="5" step="0.1" value="1.2" />
+          <span id="sensVal">1.2x</span>
+        </label>
+
+        <select id="modelSelect" class="select-compact" title="Chọn mô hình nhận diện NMF">
+          <option value="nmf_4_5_octave.json">4.5 Oct (A1–E6)</option>
+          <option value="nmf_4_octave.json">4 Oct (C2–C6)</option>
+          <option value="nmf_3_octave.json">3 Oct (C3–B5)</option>
+        </select>
+
+        <button id="btnMidi" class="btn btn-ghost">MIDI</button>
+        <button id="btnSidebar" class="btn btn-ghost">Thư viện</button>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="main-area">
+      <!-- Collapsible Library Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <div class="tabs">
+          <button class="tab active" data-tab="songs">Bài hát</button>
+          <button class="tab" data-tab="levels">Levels</button>
+          <button class="tab" data-tab="courses">Khóa học</button>
+          <button class="tab" data-tab="favorites">⭐</button>
+        </div>
+
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Tìm bài hát, nghệ sĩ, level..." />
+          <select id="levelFilter" class="select-compact" style="width:100%;margin-top:6px;">
+            <option value="all">📚 Tất cả cấp độ (Lv 1 → Lv 10)</option>
+            <option value="1">Lv 1 — Mới bắt đầu (Cơ bản 1)</option>
+            <option value="2">Lv 2 — Nhập môn (Cơ bản 2)</option>
+            <option value="3">Lv 3 — Sơ cấp (Cơ bản 3)</option>
+            <option value="4">Lv 4 — Sơ trung cấp (Cơ bản 4, Pop 1)</option>
+            <option value="5">Lv 5 — Đệm hát & Cổ điển 1</option>
+            <option value="6">Lv 6 — Trung cấp (Cơ bản 6, Pop 2)</option>
+            <option value="7">Lv 7 — Khá (Cơ bản 7, Arpeggios, Jazz 1)</option>
+            <option value="8">Lv 8 — Nâng cao (Cơ bản 8, Jazz 2)</option>
+            <option value="9">Lv 9 — Pre-Advanced 1</option>
+            <option value="10">Lv 10 — Pre-Advanced 2</option>
+          </select>
+        </div>
+
+        <div class="filter-row" id="filterRow">
+          <button class="chip active" data-filter="all">Tất cả</button>
+          <button class="chip" data-filter="bgm" id="chipBgm">♫ Có nhạc nền</button>
+          <button class="chip" data-filter="both">2 tay</button>
+          <button class="chip" data-filter="right">Tay phải</button>
+          <button class="chip" data-filter="left">Tay trái</button>
+        </div>
+
+        <div class="list-container" id="libraryList">
+          <div class="empty-hint">Đang tải dữ liệu...</div>
+        </div>
+      </aside>
+
+      <!-- Stage + Keyboard -->
+      <section class="stage-column">
+        <!-- Song / Practice Toolbar -->
+        <div class="stage-bar">
+          <div class="song-info">
+            <div class="title-row">
+              <button id="btnFav" class="icon-btn" title="Thêm vào Yêu thích" disabled>☆</button>
+              <div class="song-title" id="songTitle">Chơi tự do (Free Play)</div>
+            </div>
+            <div class="song-meta" id="songMeta">Bật Micro để nghe đàn piano thật, kết nối MIDI, hoặc chọn bài học bên trái</div>
+          </div>
+
+          <div class="stage-actions">
+            <button id="btnPrevStep" class="btn btn-ghost btn-sm" title="Lùi 1 bước (←)" disabled>←</button>
+            <button id="btnNextStep" class="btn btn-ghost btn-sm" title="Bỏ qua 1 bước (→)" disabled>→</button>
+            <button id="btnLoop" class="btn btn-ghost btn-sm" title="Lặp đoạn A-B" disabled>⟲ A–B</button>
+            <button id="btnBgm" class="btn btn-ghost btn-sm" title="Bật/tắt nhạc nền tự động (beat + đệm hợp âm)">🎵 Nhạc nền</button>
+            <button id="btnBgmFile" class="btn btn-ghost btn-sm" title="Chọn file nhạc nền .mp3/.m4a/.wav từ máy">📂 MP3</button>
+            <input type="file" id="bgmFileInput" accept="audio/*" hidden />
+            <button id="btnMidiFile" class="btn btn-ghost btn-sm" title="Mở file .mid/.kar từ máy vào khuông nhạc">📂 .MID</button>
+            <input type="file" id="midiFileInput" accept=".mid,.midi,.kar" hidden />
+            <button id="btnDownloadMidi" class="btn btn-ghost btn-sm" title="Tải file .mid của bài hiện tại" disabled>⬇ .MID</button>
+            <button id="btnMetronome" class="btn btn-ghost btn-sm" title="Máy đếm nhịp">⏱ Nhịp</button>
+            <button id="btnViewMode" class="btn btn-ghost btn-sm">🎼 Khuông nhạc</button>
+            <button id="btnPlayPreview" class="btn btn-ghost btn-sm" disabled>▶ Nghe thử</button>
+            <button id="btnRestart" class="btn btn-ghost btn-sm" title="Chơi lại (R)" disabled>↺</button>
+          </div>
+        </div>
+
+        <!-- Secondary Practice Options Strip -->
+        <div class="options-strip">
+          <div class="opt-group">
+            <span class="opt-label">Tốc độ:</span>
+            <input type="range" id="tempoSlider" min="0.5" max="1.5" step="0.05" value="1.0" />
+            <span class="opt-val" id="tempoVal">1.0×</span>
+          </div>
+
+          <div class="opt-group">
+            <span class="opt-label">Tay tập:</span>
+            <select id="handSelect" class="select-compact">
+              <option value="both">2 tay</option>
+              <option value="right">Tay phải</option>
+              <option value="left">Tay trái</option>
+            </select>
+          </div>
+
+          <label class="toggle-label"><input type="checkbox" id="chkWaitMode" checked /><span>Chờ đúng nốt</span></label>
+          <label class="toggle-label"><input type="checkbox" id="chkNoteNames" checked /><span>Tên nốt</span></label>
+          <label class="toggle-label"><input type="checkbox" id="chkKeyHints" checked /><span>Gợi ý phím</span></label>
+          <label class="toggle-label"><input type="checkbox" id="chkVisualizer" checked /><span>Phổ NMF</span></label>
+
+          <div class="opt-group opt-right">
+            <span class="opt-label">Quãng phím PC:</span>
+            <button id="btnOctDown" class="btn btn-ghost btn-xs" title="Hạ 1 quãng ([)">−</button>
+            <span class="opt-val" id="octVal">C4</span>
+            <button id="btnOctUp" class="btn btn-ghost btn-xs" title="Tăng 1 quãng (])">+</button>
+          </div>
+        </div>
+
+        <!-- Level stage selector (hidden for songs) -->
+        <div class="stage-pills" id="stagePills" hidden></div>
+
+        <!-- Live Practice HUD -->
+        <div class="hud-strip" id="hudStrip" hidden>
+          <div class="hud-card">
+            <div class="hud-k">Cần bấm</div>
+            <div class="hud-v target" id="hudTarget">—</div>
+          </div>
+          <div class="hud-card">
+            <div class="hud-k">Tiến độ</div>
+            <div class="hud-v" id="hudProgress">0 / 0</div>
+          </div>
+          <div class="hud-card">
+            <div class="hud-k">Combo</div>
+            <div class="hud-v combo" id="hudCombo">0</div>
+          </div>
+          <div class="hud-card">
+            <div class="hud-k">Chính xác</div>
+            <div class="hud-v acc" id="hudAccuracy">100%</div>
+          </div>
+          <div class="hud-card">
+            <div class="hud-k">BPM thực</div>
+            <div class="hud-v" id="hudBpm">—</div>
+          </div>
+        </div>
+
+        <!-- Sheet Music / Falling Notes Canvas -->
+        <div class="canvas-wrap">
+          <canvas id="rollCanvas"></canvas>
+          <div class="toast" id="toast" hidden></div>
+
+          <!-- Session Summary Modal -->
+          <div class="summary-overlay" id="summaryOverlay" hidden>
+            <div class="summary-card">
+              <div class="summary-emoji">🎉</div>
+              <div class="summary-title" id="summaryTitle">Hoàn thành bài tập!</div>
+              <div class="summary-stats">
+                <div><span id="sumAcc">100%</span><small>Chính xác</small></div>
+                <div><span id="sumCombo">0</span><small>Combo cao nhất</small></div>
+                <div><span id="sumWrong">0</span><small>Nốt sai</small></div>
+                <div><span id="sumTime">0s</span><small>Thời gian</small></div>
+              </div>
+              <div class="summary-actions">
+                <button id="btnSumReplay" class="btn btn-ghost">↺ Chơi lại</button>
+                <button id="btnSumNext" class="btn btn-primary" hidden>Tiếp tục →</button>
+                <button id="btnSumClose" class="btn btn-ghost">Đóng</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- NMF Activation Visualizer -->
+        <div class="nmf-strip" id="nmfStrip">
+          <canvas id="nmfCanvas"></canvas>
+        </div>
+
+        <!-- Interactive 4.5-Octave Piano Keyboard (A1 - E6, MIDI 33 - 88) -->
+        <div class="keyboard-wrap">
+          <div class="piano" id="piano"></div>
+        </div>
+
+        <footer class="hint-footer">
+          Phím tắt: <code>Space</code> Nghe thử/Dừng • <code>←</code><code>→</code> Lùi/Tiếp nốt • <code>R</code> Chơi lại • <code>[</code><code>]</code> Đổi quãng phím • Bấm đàn: <code>A–K</code> / <code>W E T Y U</code> / <code>Z–M</code>
+        </footer>
+      </section>
+    </div>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

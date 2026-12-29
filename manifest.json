@@ -1,0 +1,18 @@
+{
+  "name": "PianoWeb Pro",
+  "short_name": "PianoWeb",
+  "description": "Luyện đàn piano với nhận diện nốt thời gian thực (16kHz FFT + β-NMF), 92 khóa học, 2,243 bài hát, 5,687 level.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b1020",
+  "theme_color": "#6d28d9",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%2338bdf8'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='110' fill='%230b1020'%3E%E2%99%AA%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
