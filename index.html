@@ -52,6 +52,7 @@
         </select>
 
         <button id="btnMidi" class="btn btn-ghost">MIDI</button>
+        <button id="btnMobileOpts" class="btn btn-ghost mobile-only" title="Tùy chọn nâng cao">⚙</button>
         <button id="btnSidebar" class="btn btn-ghost">Thư viện</button>
       </div>
     </header>
@@ -88,6 +89,7 @@
         <div class="filter-row" id="filterRow">
           <button class="chip active" data-filter="all">Tất cả</button>
           <button class="chip" data-filter="bgm" id="chipBgm">♫ Có nhạc nền</button>
+          <button class="chip" data-filter="mutopia" id="chipMutopia">🎼 Cổ điển</button>
           <button class="chip" data-filter="both">2 tay</button>
           <button class="chip" data-filter="right">Tay phải</button>
           <button class="chip" data-filter="left">Tay trái</button>
@@ -113,16 +115,16 @@
           <div class="stage-actions">
             <button id="btnPrevStep" class="btn btn-ghost btn-sm" title="Lùi 1 bước (←)" disabled>←</button>
             <button id="btnNextStep" class="btn btn-ghost btn-sm" title="Bỏ qua 1 bước (→)" disabled>→</button>
-            <button id="btnLoop" class="btn btn-ghost btn-sm" title="Lặp đoạn A-B" disabled>⟲ A–B</button>
-            <button id="btnBgm" class="btn btn-ghost btn-sm" title="Bật/tắt nhạc nền tự động (beat + đệm hợp âm)">🎵 Nhạc nền</button>
-            <button id="btnBgmFile" class="btn btn-ghost btn-sm" title="Chọn file nhạc nền .mp3/.m4a/.wav từ máy">📂 MP3</button>
+            <button id="btnLoop" class="btn btn-ghost btn-sm hide-mobile" title="Lặp đoạn A-B" disabled>⟲ A–B</button>
+            <button id="btnBgm" class="btn btn-ghost btn-sm" title="Bật/tắt nhạc nền tự động (beat + đệm hợp âm)">🎵 <span class="hide-mobile">Nhạc nền</span></button>
+            <button id="btnBgmFile" class="btn btn-ghost btn-sm hide-mobile" title="Chọn file nhạc nền .mp3/.m4a/.wav từ máy">📂 MP3</button>
             <input type="file" id="bgmFileInput" accept="audio/*" hidden />
-            <button id="btnMidiFile" class="btn btn-ghost btn-sm" title="Mở file .mid/.kar từ máy vào khuông nhạc">📂 .MID</button>
+            <button id="btnMidiFile" class="btn btn-ghost btn-sm hide-mobile" title="Mở file .mid/.kar từ máy vào khuông nhạc">📂 .MID</button>
             <input type="file" id="midiFileInput" accept=".mid,.midi,.kar" hidden />
-            <button id="btnDownloadMidi" class="btn btn-ghost btn-sm" title="Tải file .mid của bài hiện tại" disabled>⬇ .MID</button>
-            <button id="btnMetronome" class="btn btn-ghost btn-sm" title="Máy đếm nhịp">⏱ Nhịp</button>
-            <button id="btnViewMode" class="btn btn-ghost btn-sm">🎼 Khuông nhạc</button>
-            <button id="btnPlayPreview" class="btn btn-ghost btn-sm" disabled>▶ Nghe thử</button>
+            <button id="btnDownloadMidi" class="btn btn-ghost btn-sm hide-mobile" title="Tải file .mid của bài hiện tại" disabled>⬇ .MID</button>
+            <button id="btnMetronome" class="btn btn-ghost btn-sm hide-mobile" title="Máy đếm nhịp">⏱ Nhịp</button>
+            <button id="btnViewMode" class="btn btn-ghost btn-sm hide-mobile">🎼 Khuông nhạc</button>
+            <button id="btnPlayPreview" class="btn btn-ghost btn-sm" disabled>▶ <span class="hide-mobile">Nghe thử</span></button>
             <button id="btnRestart" class="btn btn-ghost btn-sm" title="Chơi lại (R)" disabled>↺</button>
           </div>
         </div>

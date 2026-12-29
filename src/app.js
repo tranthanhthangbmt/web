@@ -52,6 +52,7 @@ const state = {
   songsPlayable: null,
   bgmMap: {},
   midiMap: {},
+  mutopiaList: [],
   levelsIndex: [],
   levelShards: new Map(),
 
@@ -119,6 +120,7 @@ const el = {
   sensVal: document.getElementById('sensVal'),
   modelSelect: document.getElementById('modelSelect'),
   btnMidi: document.getElementById('btnMidi'),
+  btnMobileOpts: document.getElementById('btnMobileOpts'),
   btnSidebar: document.getElementById('btnSidebar'),
   btnCloseSidebar: document.getElementById('btnCloseSidebar'),
   sidebar: document.getElementById('sidebar'),
@@ -127,6 +129,7 @@ const el = {
   levelFilter: document.getElementById('levelFilter'),
   filterRow: document.getElementById('filterRow'),
   chipBgm: document.getElementById('chipBgm'),
+  chipMutopia: document.getElementById('chipMutopia'),
   detectedNotes: document.getElementById('detectedNotes'),
 
   btnFav: document.getElementById('btnFav'),
@@ -654,7 +657,7 @@ async function loadNmfModel(filename) {
 
 async function loadInitialData() {
   try {
-    const [nmf, cfg, courses, journeys, songsIdx, levelsIdx, bgmMap, midiMap] = await Promise.all([
+    const [nmf, cfg, courses, journeys, songsIdx, levelsIdx, bgmMap, midiMap, mutopiaList] = await Promise.all([
       fetch('./public/data/nmf_4_5_octave.json').then((r) => r.json()),
       fetch('./public/data/engine_config.json').then((r) => r.json()),
       fetch('./public/data/courses.json').then((r) => r.json()),
@@ -663,6 +666,7 @@ async function loadInitialData() {
       fetch('./public/data/levels_index.json').then((r) => r.json()),
       fetch('./public/data/bgm_map.json').then((r) => r.ok ? r.json() : {}).catch(() => ({})),
       fetch('./public/data/midi_map.json').then((r) => r.ok ? r.json() : {}).catch(() => ({})),
+      fetch('./public/data/mutopia_midi_index.json').then((r) => r.ok ? r.json() : []).catch(() => []),
     ]);
 
     state.nmfModel = nmf;
@@ -673,8 +677,10 @@ async function loadInitialData() {
     state.levelsIndex = levelsIdx;
     state.bgmMap = bgmMap || {};
     state.midiMap = midiMap || {};
+    state.mutopiaList = Array.isArray(mutopiaList) ? mutopiaList : [];
     const bgmCount = songsIdx.filter((s) => Boolean(state.bgmMap[s.id])).length;
     if (el.chipBgm) el.chipBgm.textContent = `♫ Có nhạc (${bgmCount})`;
+    if (el.chipMutopia) el.chipMutopia.textContent = `🎼 Cổ điển (${state.mutopiaList.length})`;
 
     state.audioEngine = new PianoAudioEngine(nmf, cfg, {
       onNoteOn: (midi) => handleNoteOn(midi, 'mic'),
@@ -700,6 +706,42 @@ async function ensureSongsPlayable() {
     state.songsPlayable = await fetch('./public/data/songs_playable.json').then((r) => r.json());
   }
   return state.songsPlayable;
+}
+
+async function selectMutopiaMidi(entry, niceTitle) {
+  try {
+    showToast(`Đang mở ${niceTitle}...`);
+    const buf = await fetch(entry.file).then((r) => r.arrayBuffer());
+    const parsed = parseMidiArrayBuffer(buf);
+    if (!parsed.steps.length) {
+      showToast('File MIDI không có nốt nhạc hợp lệ');
+      return;
+    }
+    stopPreview();
+    state.currentItem = {
+      kind: 'song',
+      id: entry.file,
+      title: niceTitle,
+      artist: entry.composer,
+      bpm: parsed.bpm,
+      timeSignature: parsed.timeSignature,
+      instruction: `Classical MIDI • ${entry.composer}`,
+      ...parsed,
+    };
+    state.allStepsRaw = parsed.steps;
+    resetPracticeStats();
+    applyHandFilterToCurrent();
+    el.songTitle.textContent = niceTitle;
+    el.songMeta.textContent = `${entry.composer} • ${parsed.steps.length} bước • ${parsed.timeSignature} • ${parsed.bpm} BPM • Mutopia PD`;
+    el.stagePills.hidden = true;
+    setTransportEnabled(true);
+    if (el.btnDownloadMidi) el.btnDownloadMidi.disabled = true;
+    updateFavButton();
+    if (window.innerWidth <= 900) el.sidebar.classList.add('collapsed');
+    renderLibraryList();
+  } catch (err) {
+    showToast('Lỗi mở file MIDI: ' + err.message, 4000);
+  }
 }
 
 async function selectSong(songEntry) {
@@ -863,6 +905,36 @@ function renderLibraryList() {
   }
 
   if (state.tab === 'songs') {
+    if (state.filter === 'mutopia') {
+      const list = state.mutopiaList.filter((m) => {
+        const fname = m.file.split('/').pop();
+        return !q || `${m.composer} ${fname}`.toLowerCase().includes(q);
+      });
+      if (!list.length) {
+        el.libraryList.innerHTML = `<div class="empty-hint">Không tìm thấy bản cổ điển phù hợp.</div>`;
+        return;
+      }
+      for (const m of list) {
+        const fname = m.file.split('/').pop();
+        const niceTitle = fname
+          .replace(new RegExp(`^${m.composer}_`, 'i'), '')
+          .replace(/\.mid$/i, '')
+          .replace(/[_-]+/g, ' ')
+          .trim();
+        const div = document.createElement('div');
+        div.className = `list-item ${state.currentItem?.id === m.file ? 'selected' : ''}`;
+        div.innerHTML = `
+          <div class="item-title">🎼 ${escapeHtml(niceTitle)}</div>
+          <div class="item-sub">
+            <span>${escapeHtml(m.composer)}</span>
+            <span class="badge">MIDI PD</span>
+          </div>`;
+        div.addEventListener('click', () => selectMutopiaMidi(m, niceTitle));
+        el.libraryList.appendChild(div);
+      }
+      return;
+    }
+
     const filtered = state.songsIndex
       .filter((s) => {
         if (state.levelFilter !== 'all' && String(s.level) !== String(state.levelFilter)) return false;
@@ -1312,6 +1384,12 @@ el.btnMidi.addEventListener('click', async () => {
 });
 
 el.btnSidebar.addEventListener('click', () => el.sidebar.classList.toggle('collapsed'));
+if (el.btnMobileOpts) {
+  el.btnMobileOpts.addEventListener('click', () => {
+    document.body.classList.toggle('show-mobile-opts');
+    el.btnMobileOpts.classList.toggle('toggled');
+  });
+}
 if (el.btnCloseSidebar) {
   el.btnCloseSidebar.addEventListener('click', () => el.sidebar.classList.add('collapsed'));
 }

@@ -268,20 +268,21 @@ export function renderSheetMusic(ctx, w, h, dpr, item, focusBeat, hitFlash, opts
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, w, h);
 
-  // Subtle top bar: instruction + progress pill inside stage
-  if (instructionText) {
+  // Subtle top bar: instruction + progress pill inside stage (prevent overlap on narrow phones)
+  const showInstr = Boolean(instructionText) && w >= 420 * dpr;
+  if (showInstr) {
     ctx.fillStyle = 'rgba(255,255,255,0.92)';
-    ctx.font = `600 ${Math.round(13 * dpr)}px "Segoe UI", sans-serif`;
+    ctx.font = `600 ${Math.round(12 * dpr)}px "Segoe UI", sans-serif`;
     ctx.textAlign = 'left';
     ctx.textBaseline = 'top';
-    ctx.fillText(instructionText, 18 * dpr, 12 * dpr);
+    ctx.fillText(instructionText.slice(0, 40), 14 * dpr, 10 * dpr);
   }
 
   if (item && item.steps && item.steps.length) {
-    const pw = Math.min(200 * dpr, w * 0.24);
-    const ph = 12 * dpr;
-    const px = w - pw - 18 * dpr;
-    const py = 12 * dpr;
+    const pw = Math.min(180 * dpr, showInstr ? w * 0.25 : w * 0.42);
+    const ph = 10 * dpr;
+    const px = w - pw - 14 * dpr;
+    const py = 10 * dpr;
     ctx.fillStyle = 'rgba(15, 23, 42, 0.45)';
     ctx.beginPath();
     ctx.roundRect(px, py, pw, ph, ph / 2);

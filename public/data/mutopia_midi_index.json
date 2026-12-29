@@ -1,0 +1,857 @@
+[
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_anna-magdalena-20a.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_BWV-117a.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV117a/BWV-117a/BWV-117a.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_bwv-259.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV259/bwv-259/bwv-259.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_BWV-510.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV510/BWV-510/BWV-510.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_BWV-511.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV511/BWV-511/BWV-511.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_BWV-512.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV512/BWV-512/BWV-512.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_bwv347.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV347/bwv347/bwv347.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_bwv_269.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV269/bwv_269/bwv_269.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_bwv_454.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV454/bwv_454/bwv_454.mid"
+  },
+  {
+    "composer": "BachJS",
+    "file": "./public/midi_extra/BachJS_bwv_462.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BachJS/BWV462/bwv_462/bwv_462.mid"
+  },
+  {
+    "composer": "BartokB",
+    "file": "./public/midi_extra/BartokB_rom_folk_dance_1_bartok.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BartokB/rom_folk_dance_1_bartok/rom_folk_dance_1_bartok.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_LVB_Sonate_02no1_1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_1/LVB_Sonate_02no1_1.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_LVB_Sonate_02no1_2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_2/LVB_Sonate_02no1_2.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_LVB_Sonate_02no1_3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_3/LVB_Sonate_02no1_3.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_LVB_Sonate_02no1_4.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_4/LVB_Sonate_02no1_4.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_LVB_Sonate_10no1_1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O10/LVB_Sonate_10no1_1/LVB_Sonate_10no1_1.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_LVB_Sonate_10no1_3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O10/LVB_Sonate_10no1_3/LVB_Sonate_10no1_3.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_lvb_sonate_10no2_1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O10/lvb_sonate_10no2_1/lvb_sonate_10no2_1.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_lvb_sonate_10no2_2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O10/lvb_sonate_10no2_2/lvb_sonate_10no2_2.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_lvb_sonate_10no2_3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O10/lvb_sonate_10no2_3/lvb_sonate_10no2_3.mid"
+  },
+  {
+    "composer": "BeethovenLv",
+    "file": "./public/midi_extra/BeethovenLv_Trio_op11_1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BeethovenLv/O11/Trio_op11_1/Trio_op11_1.mid"
+  },
+  {
+    "composer": "BizetG",
+    "file": "./public/midi_extra/BizetG_actii.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BizetG/actii/actii.mid"
+  },
+  {
+    "composer": "BizetG",
+    "file": "./public/midi_extra/BizetG_prelude.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BizetG/prelude/prelude.mid"
+  },
+  {
+    "composer": "BrahmsJ",
+    "file": "./public/midi_extra/BrahmsJ_brahms-sapphische-ode.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BrahmsJ/O94/brahms-sapphische-ode/brahms-sapphische-ode.mid"
+  },
+  {
+    "composer": "BrahmsJ",
+    "file": "./public/midi_extra/BrahmsJ_BrahmsHornTrio.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BrahmsJ/O40/BrahmsHornTrio/BrahmsHornTrio.mid"
+  },
+  {
+    "composer": "BrahmsJ",
+    "file": "./public/midi_extra/BrahmsJ_intermezzo.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BrahmsJ/O118/intermezzo/intermezzo.mid"
+  },
+  {
+    "composer": "BrahmsJ",
+    "file": "./public/midi_extra/BrahmsJ_waltz-op39-10.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-10/waltz-op39-10.mid"
+  },
+  {
+    "composer": "BrahmsJ",
+    "file": "./public/midi_extra/BrahmsJ_waltz-op39-15.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-15/waltz-op39-15.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-01.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-01/25EF-01.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-02.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-02/25EF-02.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-03.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-03/25EF-03.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-04.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-04/25EF-04.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-05.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-05/25EF-05.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-06.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-06/25EF-06.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-07.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-07/25EF-07.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-08.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-08/25EF-08.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-09.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-09/25EF-09.mid"
+  },
+  {
+    "composer": "BurgmullerJFF",
+    "file": "./public/midi_extra/BurgmullerJFF_25EF-10.mid",
+    "source": "https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-10/25EF-10.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_10-02-i.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O10/10-02-i/10-02-i.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_chopin-op-10-09-wfi.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O10/chopin-op-10-09-wfi/chopin-op-10-09-wfi.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_chopin_nocturne_op9_n2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_chopin_nocturne_op9_n3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n3/chopin_nocturne_op9_n3.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_chp-10-01.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O10/chp-10-01/chp-10-01.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_chp-10-05.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O10/chp-10-05/chp-10-05.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_Mazurka-Op6-No1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O6/Mazurka-Op6-No1/Mazurka-Op6-No1.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_nocturne_in_b-flat_minor.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O9/nocturne_in_b-flat_minor/nocturne_in_b-flat_minor.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_op-10-12-wfi.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/O10/op-10-12-wfi/op-10-12-wfi.mid"
+  },
+  {
+    "composer": "ChopinFF",
+    "file": "./public/midi_extra/ChopinFF_TroisNouvellesEtudes_Chopin_n1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ChopinFF/B130/TroisNouvellesEtudes_Chopin_n1/TroisNouvellesEtudes_Chopin_n1.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-1/op840-1.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-10.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-10/op840-10.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-2/op840-2.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-3/op840-3.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-4.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-4/op840-4.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-5.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-5/op840-5.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-6.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-6/op840-6.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-7.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-7/op840-7.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-8.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-8/op840-8.mid"
+  },
+  {
+    "composer": "CzernyC",
+    "file": "./public/midi_extra/CzernyC_op840-9.mid",
+    "source": "https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-9/op840-9.mid"
+  },
+  {
+    "composer": "DebussyC",
+    "file": "./public/midi_extra/DebussyC_debussy_Arabesque_1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DebussyC/L66/debussy_Arabesque_1/debussy_Arabesque_1.mid"
+  },
+  {
+    "composer": "DebussyC",
+    "file": "./public/midi_extra/DebussyC_debussy_Arabesque_2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DebussyC/L66/debussy_Arabesque_2/debussy_Arabesque_2.mid"
+  },
+  {
+    "composer": "DebussyC",
+    "file": "./public/midi_extra/DebussyC_debussy_Ste_Bergamesq_Clair.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair.mid"
+  },
+  {
+    "composer": "DebussyC",
+    "file": "./public/midi_extra/DebussyC_L117-prel-4.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DebussyC/L117/L117-prel-4/L117-prel-4.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_diabeli.op149.1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/diabeli.op149.1/diabeli.op149.1.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_diabeli.op149.2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/diabeli.op149.2/diabeli.op149.2.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_op149-10.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/op149-10/op149-10.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_op149-3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/op149-3/op149-3.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_op149-4.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/op149-4/op149-4.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_op149-5.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/op149-5/op149-5.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_op149-8.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/op149-8/op149-8.mid"
+  },
+  {
+    "composer": "DiabelliA",
+    "file": "./public/midi_extra/DiabelliA_op149-9.mid",
+    "source": "https://www.mutopiaproject.org/ftp/DiabelliA/O149/op149-9/op149-9.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_02-lamortdase.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O46/02-lamortdase/02-lamortdase.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_7-MountaineersSong.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O73/7-MountaineersSong/7-MountaineersSong.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_Dans_l_antre_du_roi_de_la_montagne.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O46/Dans_l_antre_du_roi_de_la_montagne/Dans_l_antre_du_roi_de_la_montagne.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_grieg-ich-liebe-dich.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O5/grieg-ich-liebe-dich/grieg-ich-liebe-dich.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_Hjemkomst.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O58/Hjemkomst/Hjemkomst.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_No03_Albumblatt.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O12/No03_Albumblatt/No03_Albumblatt.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_troldhaugen.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O65/troldhaugen/troldhaugen.mid"
+  },
+  {
+    "composer": "GriegE",
+    "file": "./public/midi_extra/GriegE_Troldtog.mid",
+    "source": "https://www.mutopiaproject.org/ftp/GriegE/O54/Troldtog/Troldtog.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_01-overture.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/01-overture/01-overture.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_02-entree.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/02-entree/02-entree.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_03-gavotte.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/03-gavotte/03-gavotte.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_04-toccata.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/04-toccata/04-toccata.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_05-fuga.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/05-fuga/05-fuga.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_06-impertinence.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/06-impertinence/06-impertinence.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_07-concerto.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/07-concerto/07-concerto.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_08-preludio.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/08-preludio/08-preludio.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_09-menueti.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/09-menueti/09-menueti.mid"
+  },
+  {
+    "composer": "HandelGF",
+    "file": "./public/midi_extra/HandelGF_10-menuetii.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/10-menuetii/10-menuetii.mid"
+  },
+  {
+    "composer": "HaydnFJ",
+    "file": "./public/midi_extra/HaydnFJ_hob-xvi-27-i-allegro-con-brio.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-i-allegro-con-brio/hob-xvi-27-i-allegro-con-brio.mid"
+  },
+  {
+    "composer": "HaydnFJ",
+    "file": "./public/midi_extra/HaydnFJ_hob-xvi-27-ii-menuet-trio.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-ii-menuet-trio/hob-xvi-27-ii-menuet-trio.mid"
+  },
+  {
+    "composer": "HaydnFJ",
+    "file": "./public/midi_extra/HaydnFJ_hob-xvi-27-iii-presto.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-iii-presto/hob-xvi-27-iii-presto.mid"
+  },
+  {
+    "composer": "HaydnFJ",
+    "file": "./public/midi_extra/HaydnFJ_hob-xvi-28-i-allegro-moderato.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-i-allegro-moderato/hob-xvi-28-i-allegro-moderato.mid"
+  },
+  {
+    "composer": "HaydnFJ",
+    "file": "./public/midi_extra/HaydnFJ_hob-xvi-28-ii-menuetto.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-ii-menuetto/hob-xvi-28-ii-menuetto.mid"
+  },
+  {
+    "composer": "HaydnFJ",
+    "file": "./public/midi_extra/HaydnFJ_hob-xvi-28-iii-presto.mid",
+    "source": "https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-iii-presto/hob-xvi-28-iii-presto.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_a-breeze-from-alabama.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/a-breeze-from-alabama/a-breeze-from-alabama.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_bethena.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/bethena/bethena.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_EliteSyncopations.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/EliteSyncopations/EliteSyncopations.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_entertainer.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/entertainer/entertainer.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_eugenia.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/eugenia/eugenia.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_magnetic.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/magnetic/magnetic.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_PineappleRag.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/PineappleRag/PineappleRag.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_SomethingDoing.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/SomethingDoing/SomethingDoing.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_TheStrenuousLife.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/TheStrenuousLife/TheStrenuousLife.mid"
+  },
+  {
+    "composer": "JoplinS",
+    "file": "./public/midi_extra/JoplinS_WallStreetRag.mid",
+    "source": "https://www.mutopiaproject.org/ftp/JoplinS/WallStreetRag/WallStreetRag.mid"
+  },
+  {
+    "composer": "LisztF",
+    "file": "./public/midi_extra/LisztF_ballade.mid",
+    "source": "https://www.mutopiaproject.org/ftp/LisztF/ballade/ballade.mid"
+  },
+  {
+    "composer": "LisztF",
+    "file": "./public/midi_extra/LisztF_liszt-consolation-no1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/LisztF/S.172/liszt-consolation-no1/liszt-consolation-no1.mid"
+  },
+  {
+    "composer": "LisztF",
+    "file": "./public/midi_extra/LisztF_liszt-consolation-no3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/LisztF/S.172/liszt-consolation-no3/liszt-consolation-no3.mid"
+  },
+  {
+    "composer": "LisztF",
+    "file": "./public/midi_extra/LisztF_liszt-consolation-no4.mid",
+    "source": "https://www.mutopiaproject.org/ftp/LisztF/S.172/liszt-consolation-no4/liszt-consolation-no4.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_k153.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV153/k153/k153.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_k154.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV154/k154/k154.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_k375g.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/Anh41/k375g/k375g.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_k6deest.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/K6deest/k6deest/k6deest.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_KV309_1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV309/KV309_1/KV309_1.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_KV331_1_1_tema.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_1_tema/KV331_1_1_tema.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_KV331_1_2_var1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_2_var1/KV331_1_2_var1.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_KV331_1_3_var2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_3_var2/KV331_1_3_var2.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_KV331_1_4_var3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_4_var3/KV331_1_4_var3.mid"
+  },
+  {
+    "composer": "MozartWA",
+    "file": "./public/midi_extra/MozartWA_KV331_1_5_var4.mid",
+    "source": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_5_var4/KV331_1_5_var4.mid"
+  },
+  {
+    "composer": "PachelbelJ",
+    "file": "./public/midi_extra/PachelbelJ_fugue-3-7.mid",
+    "source": "https://www.mutopiaproject.org/ftp/PachelbelJ/fugue-3-7/fugue-3-7.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude-op3-no2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O3/rach-prelude-op3-no2/rach-prelude-op3-no2.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-01.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-01/rach-prelude23-01.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-02.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-02/rach-prelude23-02.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-03.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-03/rach-prelude23-03.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-04.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-04/rach-prelude23-04.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-05.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-05/rach-prelude23-05.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-06.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-06/rach-prelude23-06.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-08.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-08/rach-prelude23-08.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-09.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-09/rach-prelude23-09.mid"
+  },
+  {
+    "composer": "RachmaninoffS",
+    "file": "./public/midi_extra/RachmaninoffS_rach-prelude23-10.mid",
+    "source": "https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-10/rach-prelude23-10.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_Celle.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Chapitres/Celle/Celle.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_Danse.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Croquis/Danse/Danse.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_Espanana.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Croquis/Espanana/Espanana.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_Le_porteur.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Chapitres/Le_porteur/Le_porteur.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_no_1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_1/no_1.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_no_2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_2/no_2.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_no_3.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_3/no_3.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_Regrets.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Chapitres/Regrets/Regrets.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_Sa_Taille.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Trois_Valses/Sa_Taille/Sa_Taille.mid"
+  },
+  {
+    "composer": "SatieE",
+    "file": "./public/midi_extra/SatieE_Tyrolienne.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SatieE/Croquis/Tyrolienne/Tyrolienne.mid"
+  },
+  {
+    "composer": "ScarlattiD",
+    "file": "./public/midi_extra/ScarlattiD_ds_sonate_c.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ScarlattiD/ds_sonate_c/ds_sonate_c.mid"
+  },
+  {
+    "composer": "ScarlattiD",
+    "file": "./public/midi_extra/ScarlattiD_scarlatti-k455.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ScarlattiD/K455/scarlatti-k455/scarlatti-k455.mid"
+  },
+  {
+    "composer": "ScarlattiD",
+    "file": "./public/midi_extra/ScarlattiD_scarlatti-k491.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ScarlattiD/K491/scarlatti-k491/scarlatti-k491.mid"
+  },
+  {
+    "composer": "ScarlattiD",
+    "file": "./public/midi_extra/ScarlattiD_sonatensatz.mid",
+    "source": "https://www.mutopiaproject.org/ftp/ScarlattiD/K11/sonatensatz/sonatensatz.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_Erlkoenig.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D328/Erlkoenig/Erlkoenig.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_Erlkoenig_alt.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D328/Erlkoenig_alt/Erlkoenig_alt.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_gretchen.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D118/gretchen/gretchen.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_SchubertF-D120-TrostInThraenen.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D120/SchubertF-D120-TrostInThraenen/SchubertF-D120-TrostInThraenen.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_SchubertF-D162_NaeheDesGeliebten.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D162/SchubertF-D162_NaeheDesGeliebten/SchubertF-D162_NaeheDesGeliebten.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_SchubertF-D163-D165_SaengersMorgenlied.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D163/SchubertF-D163-D165_SaengersMorgenlied/SchubertF-D163-D165_SaengersMorgenlied.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_SchubertF-D210-DieLiebe.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D210/SchubertF-D210-DieLiebe/SchubertF-D210-DieLiebe.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_SchubertF-D257-Heidenroeslein.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D257/SchubertF-D257-Heidenroeslein/SchubertF-D257-Heidenroeslein.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_SchubertF-D259-AnDenMond.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.mid"
+  },
+  {
+    "composer": "SchubertF",
+    "file": "./public/midi_extra/SchubertF_SchubertF-D296-AnDenMond.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchubertF/D296/SchubertF-D296-AnDenMond/SchubertF-D296-AnDenMond.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_romanze-op28-2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O28/romanze-op28-2/romanze-op28-2.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_schumann-widmung-low.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O25/schumann-widmung-low/schumann-widmung-low.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_schumann-widmung.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O25/schumann-widmung/schumann-widmung.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_SchumannOp15No01.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No01/SchumannOp15No01.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_SchumannOp15No02.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No02/SchumannOp15No02.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_SchumannOp15No03.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No03/SchumannOp15No03.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_SchumannOp15No04.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No04/SchumannOp15No04.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_SchumannOp15No05.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No05/SchumannOp15No05.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_SchumannOp15No06.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No06/SchumannOp15No06.mid"
+  },
+  {
+    "composer": "SchumannR",
+    "file": "./public/midi_extra/SchumannR_SchumannOp15No07.mid",
+    "source": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No07/SchumannOp15No07.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_01MorningPrayer.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/01MorningPrayer/01MorningPrayer.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_05MarchOfTheWoodenSoldiers.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/05MarchOfTheWoodenSoldiers/05MarchOfTheWoodenSoldiers.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_16OldFrenchSong.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/16OldFrenchSong/16OldFrenchSong.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_dansenapolitaine.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/dansenapolitaine/dansenapolitaine.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_dumka.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O59/dumka/dumka.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_Tschaikowsky-op37.1.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O37/Tschaikowsky-op37.1/Tschaikowsky-op37.1.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_Tschaikowsky-op37.2.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O37/Tschaikowsky-op37.2/Tschaikowsky-op37.2.mid"
+  },
+  {
+    "composer": "TchaikovskyPI",
+    "file": "./public/midi_extra/TchaikovskyPI_Tschaikowsky-op37.8.mid",
+    "source": "https://www.mutopiaproject.org/ftp/TchaikovskyPI/O37/Tschaikowsky-op37.8/Tschaikowsky-op37.8.mid"
+  }
+]

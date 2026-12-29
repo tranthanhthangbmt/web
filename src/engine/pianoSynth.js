@@ -1,9 +1,18 @@
 /**
- * Lightweight polyphonic Web Audio piano synthesizer for virtual keys & song preview.
+ * Warm acoustic-style Web Audio piano synthesizer with:
+ *   - 3-partial harmonic string model (slightly detuned unison + overtones)
+ *   - Subtle hammer strike noise transient
+ *   - Generated room Convolution Reverb (0 KB external assets!)
+ *   - Gentle master DynamicsCompressor to prevent chord clipping
+ * Plus original Simply Piano SFX playback & synthesized backing beat/pad.
  */
 export class PianoSynth {
   constructor() {
     this.ctx = null;
+    this.masterGain = null;
+    this.reverbNode = null;
+    this.reverbGain = null;
+    this.noiseBuffer = null;
     this.activeVoices = new Map();
     this.sfxCache = new Map();
     this.sfxUrls = {
@@ -41,7 +50,50 @@ export class PianoSynth {
   _ensureCtx() {
     if (!this.ctx) {
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
-      this.ctx = new AudioCtx();
+      const ctx = new AudioCtx();
+      this.ctx = ctx;
+
+      // Gentle master compressor + output gain
+      const comp = ctx.createDynamicsCompressor();
+      comp.threshold.value = -16;
+      comp.knee.value = 18;
+      comp.ratio.value = 3.5;
+      comp.attack.value = 0.004;
+      comp.release.value = 0.16;
+
+      const master = ctx.createGain();
+      master.gain.value = 0.85;
+      comp.connect(master);
+      master.connect(ctx.destination);
+      this.masterGain = comp;
+
+      // Subtle room convolution reverb (generated procedurally)
+      const irLen = Math.floor(ctx.sampleRate * 1.45);
+      const ir = ctx.createBuffer(2, irLen, ctx.sampleRate);
+      for (let ch = 0; ch < 2; ch++) {
+        const data = ir.getChannelData(ch);
+        for (let i = 0; i < irLen; i++) {
+          const decay = Math.pow(1 - i / irLen, 3.2);
+          data[i] = (Math.random() * 2 - 1) * decay;
+        }
+      }
+      const convolver = ctx.createConvolver();
+      convolver.buffer = ir;
+      const revGain = ctx.createGain();
+      revGain.gain.value = 0.22;
+      convolver.connect(revGain);
+      revGain.connect(comp);
+      this.reverbNode = convolver;
+      this.reverbGain = revGain;
+
+      // Short noise burst buffer for piano hammer attack
+      const nLen = Math.floor(ctx.sampleRate * 0.035);
+      const nBuf = ctx.createBuffer(1, nLen, ctx.sampleRate);
+      const nData = nBuf.getChannelData(0);
+      for (let i = 0; i < nLen; i++) {
+        nData[i] = (Math.random() * 2 - 1) * (1 - i / nLen);
+      }
+      this.noiseBuffer = nBuf;
     }
     if (this.ctx.state === 'suspended') {
       this.ctx.resume();
@@ -53,50 +105,79 @@ export class PianoSynth {
     return 440 * Math.pow(2, (midi - 69) / 12);
   }
 
-  playNote(midi, durationSec = 0.9, gainLevel = 0.28) {
+  playNote(midi, durationSec = 1.0, gainLevel = 0.28) {
     const ctx = this._ensureCtx();
     const now = ctx.currentTime;
     const freq = this.midiToFreq(midi);
+    const dur = Math.max(0.28, durationSec);
+    // Higher notes decay naturally faster than bass notes
+    const naturalDecay = dur * (midi < 48 ? 1.55 : midi > 72 ? 0.8 : 1.15);
 
-    const osc1 = ctx.createOscillator();
-    const osc2 = ctx.createOscillator();
     const filter = ctx.createBiquadFilter();
-    const gain = ctx.createGain();
+    filter.type = 'lowpass';
+    const bright = Math.min(6200, Math.max(1100, freq * (midi < 55 ? 8.5 : 5.5)));
+    filter.frequency.setValueAtTime(bright, now);
+    filter.frequency.exponentialRampToValueAtTime(Math.max(380, freq * 1.45), now + naturalDecay);
 
+    const env = ctx.createGain();
+    env.gain.setValueAtTime(0.0001, now);
+    env.gain.linearRampToValueAtTime(gainLevel, now + 0.008);
+    env.gain.exponentialRampToValueAtTime(gainLevel * 0.55, now + 0.12);
+    env.gain.exponentialRampToValueAtTime(0.0008, now + naturalDecay);
+
+    // Unison fundamental pair (slight detune for warm acoustic piano body)
+    const osc1 = ctx.createOscillator();
     osc1.type = 'triangle';
     osc1.frequency.setValueAtTime(freq, now);
+
+    const osc2 = ctx.createOscillator();
     osc2.type = 'sine';
-    osc2.frequency.setValueAtTime(freq * 2, now);
+    osc2.frequency.setValueAtTime(freq * 1.0018, now);
+    const g2 = ctx.createGain();
+    g2.gain.value = 0.42;
 
-    const overtoneGain = ctx.createGain();
-    overtoneGain.gain.setValueAtTime(0.18, now);
-    overtoneGain.gain.exponentialRampToValueAtTime(0.01, now + Math.min(durationSec, 0.5));
+    // 2nd & 3rd harmonics
+    const osc3 = ctx.createOscillator();
+    osc3.type = 'sine';
+    osc3.frequency.setValueAtTime(freq * 2.002, now);
+    const g3 = ctx.createGain();
+    g3.gain.setValueAtTime(0.22, now);
+    g3.gain.exponentialRampToValueAtTime(0.015, now + Math.min(naturalDecay, 0.55));
 
-    filter.type = 'lowpass';
-    filter.frequency.setValueAtTime(Math.min(freq * 6, 4800), now);
-    filter.frequency.exponentialRampToValueAtTime(Math.max(freq * 1.8, 300), now + durationSec);
-
-    gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.linearRampToValueAtTime(gainLevel, now + 0.012);
-    gain.gain.exponentialRampToValueAtTime(0.0008, now + durationSec);
+    // Subtle hammer strike transient
+    const hammer = ctx.createBufferSource();
+    hammer.buffer = this.noiseBuffer;
+    const hFilter = ctx.createBiquadFilter();
+    hFilter.type = 'bandpass';
+    hFilter.frequency.value = Math.min(3500, Math.max(650, freq * 3.2));
+    hFilter.Q.value = 1.6;
+    const hGain = ctx.createGain();
+    hGain.gain.value = gainLevel * 0.24;
 
     osc1.connect(filter);
-    osc2.connect(overtoneGain);
-    overtoneGain.connect(filter);
-    filter.connect(gain);
-    gain.connect(ctx.destination);
+    osc2.connect(g2); g2.connect(filter);
+    osc3.connect(g3); g3.connect(filter);
+    hammer.connect(hFilter); hFilter.connect(hGain); hGain.connect(filter);
+
+    filter.connect(env);
+    env.connect(this.masterGain);
+    env.connect(this.reverbNode);
 
     osc1.start(now);
     osc2.start(now);
-    osc1.stop(now + durationSec + 0.05);
-    osc2.stop(now + durationSec + 0.05);
+    osc3.start(now);
+    hammer.start(now);
+    const stopAt = now + naturalDecay + 0.06;
+    osc1.stop(stopAt);
+    osc2.stop(stopAt);
+    osc3.stop(stopAt);
 
-    this.activeVoices.set(midi, { osc1, osc2, gain });
+    this.activeVoices.set(midi, { env });
     setTimeout(() => {
-      if (this.activeVoices.get(midi)?.gain === gain) {
+      if (this.activeVoices.get(midi)?.env === env) {
         this.activeVoices.delete(midi);
       }
-    }, (durationSec + 0.1) * 1000);
+    }, (naturalDecay + 0.12) * 1000);
   }
 
   playClick(accent = false) {
@@ -113,12 +194,11 @@ export class PianoSynth {
     gain.gain.setValueAtTime(accent ? 0.24 : 0.12, now);
     gain.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
     osc.connect(gain);
-    gain.connect(ctx.destination);
+    gain.connect(this.masterGain);
     osc.start(now);
     osc.stop(now + 0.06);
   }
 
-  /** Soft kick/hi-hat groove hit for synthesized backing track */
   playDrumBeat(beatIdx = 0, beatsPerBar = 4, vol = 0.25) {
     const ctx = this._ensureCtx();
     const now = ctx.currentTime;
@@ -126,7 +206,6 @@ export class PianoSynth {
     const isBackbeat = beatsPerBar >= 4 && beatIdx === 2;
 
     if (isDownbeat || isBackbeat) {
-      // Soft kick / bass thump
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
       osc.type = 'sine';
@@ -135,11 +214,10 @@ export class PianoSynth {
       gain.gain.setValueAtTime((isDownbeat ? 0.22 : 0.14) * vol * 2, now);
       gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
       osc.connect(gain);
-      gain.connect(ctx.destination);
+      gain.connect(this.masterGain);
       osc.start(now);
       osc.stop(now + 0.17);
     } else {
-      // Soft shaker / hi-hat tick
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
       osc.type = 'triangle';
@@ -147,13 +225,12 @@ export class PianoSynth {
       gain.gain.setValueAtTime(0.03 * vol * 2, now);
       gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.035);
       osc.connect(gain);
-      gain.connect(ctx.destination);
+      gain.connect(this.masterGain);
       osc.start(now);
       osc.stop(now + 0.04);
     }
   }
 
-  /** Pleasant warm chord pad for auto-accompaniment */
   playPadChord(midis, durationSec = 1.4, vol = 0.14) {
     if (!midis || !midis.length) return;
     const ctx = this._ensureCtx();
@@ -174,13 +251,13 @@ export class PianoSynth {
       gain.gain.exponentialRampToValueAtTime(0.0008, now + durationSec);
       osc.connect(filter);
       filter.connect(gain);
-      gain.connect(ctx.destination);
+      gain.connect(this.masterGain);
+      gain.connect(this.reverbNode);
       osc.start(now);
       osc.stop(now + durationSec + 0.05);
     }
   }
 
-  /** Celebratory original SFX (star1/2/3 + success/course_celebration) */
   playCelebration(accuracy = 100) {
     if (accuracy >= 90) {
       this._playSfx('celebration', 0.65);
